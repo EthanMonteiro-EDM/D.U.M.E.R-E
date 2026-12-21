@@ -1,4 +1,4 @@
-#The Starting Info
+# The Starting Info
 
 Title: The Journey of Building D.U.M.E.R - E
 Author: EDM
