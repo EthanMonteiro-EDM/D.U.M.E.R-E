@@ -30,7 +30,17 @@ The first thing I did was I drew a quick sketch as to what I was going to be mak
 
 Having never had done CAD before, this was a huge learning experience for me. I did some research on how to do the basics of CAD design, like the process of drawing your sketch and extruding to make your 3D shape. Once I figured out how to do these basic functions, I was able to make the main box that would be my robot arm basement. I decided on the following dimensions:
 - The walls would be 6mm thick
+- The basement itself would be 60mm tall
+- The basement is going to be a 120mm by 120mm box (subject to change)
+- Wings that jut out 27mm on either side, they will allow me to clamp down the robot arm easier
+
+These dimensions are all rough estimates of what I think the end project is going to look like, however, I'm not setting any of this in stone as it will be the final size of my PCB that dictates what the dimensions of this basement should be. 
+
+I also had to learn how to make screw holes, and where to place them. This is where I made the decision to make the main structure of my basement actually the lid, where the bottom will screw on and off. This will allow me to have much easier access to my electronics when it's time to physically build the arm. I intentionally did not add the standoffs required to mount my PCB, as (like I previously explained), I want to save the final measurements surrounding the PCB for when I have that step done.
+
+The last thing I did was add two small holes. One of these holes will allow the DC Barrel Jack to pass through and power the arm, and the other will allow me to flash the robot arm when it is fully assembled for easy debugging. \
+<img height="250" alt="BasementLid" src="https://github.com/user-attachments/assets/338d5597-4c36-460d-8ac5-70746fafa1b9" />
+<img height="250" alt="BasementBase" src="https://github.com/user-attachments/assets/4fc317d9-4746-499c-ba62-90295223901a" />
 
 
-I also had to learn how to make screw holes, and where to place them. This is where I made the decision to make the main structure of my basement actually the lid, where the bottom will screw on and off. This will allow me to have much easier access to my electronics when it's time to physically build the arm. I intentionally did not add the standoffs required to mount my PCB, as I want to wait until later before 
 
