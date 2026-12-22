@@ -20,3 +20,17 @@ I decided the following specs of the robot:
 As noticed in the corner, I also calculated a very rough ABSOLUTE MAXIMUM carrying capacity of the robot arm. This estimation was done with the help of Gemini, who estimated the weight of the components and filament. According to the estimates, the maximum carrying capacity of my robot arm when it is fully horizontally extended to 30cm will be ~108g. This is much better than expected, as this means the arm could probably carry around 200 to 300 grams depending on its actual extension.
 
 Time Spent: ~2h
+
+# 22/12/2026, 14:18: The Basement
+The goal of this session was to create a rough plan the CAD design for the basement of the robot arm. This is the part of the robot arm that will house all of the main circuitry, including the ESP32 brain, the custom PCB, all of the excess wiring and any other loose ends involved in this project. 
+
+The first thing I did was I drew a quick sketch as to what I was going to be making in Fusion 360. 
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/901f6890-cb7c-469d-a1dd-7726e38e1a51" />
+
+Having never had done CAD before, this was a huge learning experience for me. I did some research on how to do the basics of CAD design, like the process of drawing your sketch and extruding to make your 3D shape. Once I figured out how to do these basic functions, I was able to make the main box that would be my robot arm basement. I decided on the following dimensions:
+- The walls would be 6mm thick
+
+
+I also had to learn how to make screw holes, and where to place them. This is where I made the decision to make the main structure of my basement actually the lid, where the bottom will screw on and off. This will allow me to have much easier access to my electronics when it's time to physically build the arm. I intentionally did not add the standoffs required to mount my PCB, as I want to wait until later before 
+
