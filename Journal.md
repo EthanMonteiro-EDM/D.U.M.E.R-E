@@ -42,5 +42,43 @@ The last thing I did was add two small holes. One of these holes will allow the 
 <img height="250" alt="BasementLid" src="https://github.com/user-attachments/assets/338d5597-4c36-460d-8ac5-70746fafa1b9" />
 <img height="250" alt="BasementBase" src="https://github.com/user-attachments/assets/4fc317d9-4746-499c-ba62-90295223901a" />
 
+Time spent: ~2h
+
+# 23/12/2026, 00:27: The Arm
+
+To say that this is the session I encountered the bottleneck that would be my lack of design skills. The goal of this session was initially to design all three of the arm segments, and then put it all together in CAD as one big arm and I would be able to move on from CAD. I severely underestimated the difficulty and lack of prior planning I had going into this.
+
+As you may notice from my initial design, I thought I would be making a long bar that would just attach to the base, and then it would have a capsule that stores each servo. So the first task was to complete that upper lid that would allow me to throw the base servo onto the top of the basement, while also allowing the wires to travel into the basement. 
+\
+\
+<img height="250" alt="ArmAssembly2" src="https://github.com/user-attachments/assets/116121c2-f336-4243-ba2c-9efd6c4cf420" />
+<img height="250" alt="ArmAssembly" src="https://github.com/user-attachments/assets/ecfcf469-b3f9-42ed-b572-d8615a40458b" />
+\
+After going back and forth on the design and how I would actually attach the servo to the base, I realized that the entire purpose of those servo ears are to be able to screw the servo into a surface. So I made a new design that put the servo into the "floor" of the ceiling rather than having it rest on top. I was then able to throw two cuts onto either side of the servo, and this is where I will be running all of the wires from the servos along the actual arm. 
+
+Then, to clean up the look a bit, I added a lid to this basement that would screw on, just to keep the servo tucked away. I did unintentionally omit (I forgot) the cutouts that would be needed to run the wires like I did below, but I will fix that in the next session.
+
+Now when it comes to making these actual arms, I didn't think it would be a big deal, as mentioned earlier. I threw together a big box and stuck a servo inside an even bigger capsule and almost called it a day. However, I realized that that the amount of weight I can probably put on the small brass gear of the base servo should probably be as minimal as possible. So, I redid my entire design and went a bit off the script of the initial plan to try and cut back on as much filament as possible that would need to be used, while hopefully not compromising on strength. The end result was the arm component that you see below.
+\
+\
+<img height="200" alt="Lower Arm2" src="https://github.com/user-attachments/assets/ab874acd-7066-4e37-9f31-6b2c17ff4dac" />
+<img height="200" alt="Lower Arm" src="https://github.com/user-attachments/assets/70eaf06a-0b4d-43dc-901c-142bdfac8e67" />
+\
+It is designed so that I should be able to squeeze the servo into it's socket, and then screw it in via the ears where it is almost entirely exposed with no capsule. This should save on a lot of weight. The inside of the arm is hollow to allow me to run the servo cable down, and then it has a cutout on the end so that I can route it out of the arm and into the basement, as it can't go through the bottom for obvious reasons. I have yet to design the holes for the servo horn to attach to the base of this component, however the reason for this is that I am taking some time to consider whether or not I should decrease the length of this arm component and then increase the lengths of the other arm components, which might allow the arm to become more functional (and will decrease the sideways torque on the base servo). 
+
+This took a lot of time for not a lot of actual progress made, which is unfortunate. However, I do believe that with this design now cemented, I will be able to create the Upper Arm and Forearm pretty quickly, and might hopefully get to the actual hand as well in the next session. 
+
+Goals for Next Session:
+- Add the screw holes into the base of the Lower Arm so that it can attach to the Base Servo
+- Complete the CAD for Upper Arm and Forearm
+- Resize the Lower Arm based on final decision
+- (At least) start designing the hand
+
+While I know that this CAD is going to take me a long time, I am still confident in my progress, as I have more experience in designing PCBs versus CAD. 
+
+Time Spent: ~3.5h
+
+
+
 
 
